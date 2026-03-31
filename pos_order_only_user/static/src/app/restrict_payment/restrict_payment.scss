@@ -1,0 +1,8 @@
+.o_pos_order_only_user {
+    .pay-button,
+    .actionpad .pay-order-button,
+    .actionpad .button-pay,
+    .actionpad [data-action="payment"] {
+        display: none !important;
+    }
+}
